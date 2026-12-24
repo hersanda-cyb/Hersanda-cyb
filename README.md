@@ -1,7 +1,4 @@
-```markdown
-<div align="center">
-
-```console
+```text
 ┌────────────────────────────────────────────────────────────────┐
 │  root@hersanda-cyb:~# ./profile.sh --verbose                   │
 │                                                                │
@@ -10,8 +7,6 @@
 │  [+] Specialty  : Web Exploitation & SQL Injection             │
 │  [+] Status     : Hunting vulnerabilities responsibly...       │
 └────────────────────────────────────────────────────────────────┘
-
-```
 
 ---
 
